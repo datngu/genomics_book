@@ -81,5 +81,8 @@ Data flows in one direction: GitHub Releases + GoatCounter → `stats/` (committ
   `content/supporters.md` is the hand-edited thank-you list, rendered at `/supporters/` and linked from the donation section.
   `static/donate-qr.svg` was regenerated from the bank app's VietQR payload (Techcombank 970407, account 9394247999, CRC verified) and checked by decoding it.
   Never edit the SVG by hand; regenerate it from the payload if the account changes.
+- `static/logo.svg` is the logo (header, favicon).
+  `static/og.png` (link preview, `og:image`) and `static/apple-touch-icon.png` are rendered from it by `brand/build.sh`; never edit them by hand.
+  Without `og:image`, link previews fall back to the donation QR.
 - `stats/*.csv` are append/upsert histories written by the workflow.
   Do not rewrite them by hand except to fix corrupted data.

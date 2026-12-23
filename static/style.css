@@ -87,7 +87,7 @@ strong, b { color: var(--accent); font-weight: 600; }
 /* Header and footer */
 .site-header { border-bottom: 1px solid var(--line); font-family: var(--sans); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; min-height: 3.5rem; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
-.brand { color: var(--ink); font-weight: 600; font-size: .95rem; }
+.brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 600; font-size: .95rem; }
 .brand:hover { text-decoration: none; color: var(--accent); }
 .site-header nav { display: flex; gap: 4px 18px; flex-wrap: wrap; font-size: .9rem; }
 .site-header nav a { color: var(--ink-2); }
