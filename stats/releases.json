@@ -19,6 +19,25 @@
     ]
   },
   {
+    "tag": "du-lieu-he-gen-v0.2.0",
+    "chapter": "du-lieu-he-gen",
+    "version": "0.2.0",
+    "name": "Dữ liệu hệ gen được tạo ra như thế nào?",
+    "published_at": "2026-12-23T15:33:39Z",
+    "notes": "- Chỉnh văn phong, bớt lặp ý và bớt in đậm.\n- Thống nhất thuật ngữ và sửa một số lỗi nội dung.\n- Giải thích rõ hơn quy ước allele A và B trong hình về array.\n",
+    "html_url": "https://github.com/datngu/genomics_book/releases/tag/du-lieu-he-gen-v0.2.0",
+    "assets": [
+      {
+        "id": 928832658,
+        "name": "du-lieu-he-gen-v0.2.0.pdf",
+        "size": 245338,
+        "download_count": 0,
+        "updated_at": "2026-12-23T15:33:37Z",
+        "url": "https://github.com/datngu/genomics_book/releases/download/du-lieu-he-gen-v0.2.0/du-lieu-he-gen-v0.2.0.pdf"
+      }
+    ]
+  },
+  {
     "tag": "loi-tua-v0.1.0",
     "chapter": "loi-tua",
     "version": "0.1.0",
@@ -57,6 +76,25 @@
     ]
   },
   {
+    "tag": "luoc-su-v0.2.0",
+    "chapter": "luoc-su",
+    "version": "0.2.0",
+    "name": "Lược sử sinh học phân tử và sự ra đời của hệ gen học tính toán",
+    "published_at": "2026-12-23T15:33:34Z",
+    "notes": "- Chỉnh văn phong, bớt lặp ý và bớt in đậm.\n- Thống nhất thuật ngữ và sửa một số lỗi nội dung.\n- Bổ sung tên bài báo trong các chú thích.\n",
+    "html_url": "https://github.com/datngu/genomics_book/releases/tag/luoc-su-v0.2.0",
+    "assets": [
+      {
+        "id": 928832328,
+        "name": "luoc-su-v0.2.0.pdf",
+        "size": 234790,
+        "download_count": 0,
+        "updated_at": "2026-12-23T15:33:33Z",
+        "url": "https://github.com/datngu/genomics_book/releases/download/luoc-su-v0.2.0/luoc-su-v0.2.0.pdf"
+      }
+    ]
+  },
+  {
     "tag": "tu-duy-thong-ke-v0.1.0",
     "chapter": "tu-duy-thong-ke",
     "version": "0.1.0",
@@ -72,6 +110,44 @@
         "download_count": 25,
         "updated_at": "2026-10-25T10:09:25Z",
         "url": "https://github.com/datngu/genomics_book/releases/download/tu-duy-thong-ke-v0.1.0/tu-duy-thong-ke-v0.1.0.pdf"
+      }
+    ]
+  },
+  {
+    "tag": "tu-duy-thong-ke-v0.2.0",
+    "chapter": "tu-duy-thong-ke",
+    "version": "0.2.0",
+    "name": "Tư duy thống kê cho hệ gen học",
+    "published_at": "2026-12-23T15:33:43Z",
+    "notes": "- Dùng một ví dụ SNP A/G xuyên suốt chương.\n- Vẽ lại hình về genotype calling và eQTL.\n- Chỉnh văn phong và diễn giải rõ hơn ở nhiều đoạn.\n",
+    "html_url": "https://github.com/datngu/genomics_book/releases/tag/tu-duy-thong-ke-v0.2.0",
+    "assets": [
+      {
+        "id": 928833067,
+        "name": "tu-duy-thong-ke-v0.2.0.pdf",
+        "size": 398046,
+        "download_count": 0,
+        "updated_at": "2026-12-23T15:33:42Z",
+        "url": "https://github.com/datngu/genomics_book/releases/download/tu-duy-thong-ke-v0.2.0/tu-duy-thong-ke-v0.2.0.pdf"
+      }
+    ]
+  },
+  {
+    "tag": "xac-suat-v0.1.0",
+    "chapter": "xac-suat",
+    "version": "0.1.0",
+    "name": "Ôn tập xác suất, phân phối và likelihood",
+    "published_at": "2026-12-23T15:33:47Z",
+    "notes": "Bản nháp đầu tiên.\n",
+    "html_url": "https://github.com/datngu/genomics_book/releases/tag/xac-suat-v0.1.0",
+    "assets": [
+      {
+        "id": 928833428,
+        "name": "xac-suat-v0.1.0.pdf",
+        "size": 421879,
+        "download_count": 0,
+        "updated_at": "2026-12-23T15:33:46Z",
+        "url": "https://github.com/datngu/genomics_book/releases/download/xac-suat-v0.1.0/xac-suat-v0.1.0.pdf"
       }
     ]
   }
